@@ -128,28 +128,10 @@
         <div class="help2__grid">
           <div class="contactcard">
             <h2>Contact us</h2>
-            <p>Send us a message and we'll get back to you by email.</p>
-            <form id="contactForm" class="cform" novalidate>
-              <label class="cform__field">
-                <span>Your name</span>
-                <input type="text" id="cf-name" name="name" autocomplete="name" required />
-              </label>
-              <label class="cform__field">
-                <span>Your email</span>
-                <input type="email" id="cf-email" name="email" autocomplete="email" required />
-              </label>
-              <label class="cform__field">
-                <span>How can we help?</span>
-                <textarea id="cf-message" name="message" rows="5" required></textarea>
-              </label>
-              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
-              <button type="submit" class="btn btn--cta" id="cf-submit">Send message</button>
-              <p class="cform__status" id="cf-status" role="status" aria-live="polite"></p>
-            </form>
-            <div class="contact__success" id="contactSuccess" hidden>
-              <img src="assets/images/nurro-subscribe.png" alt="Nurro the cat, celebrating" />
-              <h3>Message launched!</h3>
-              <p>Thanks! Your message is on its way, we'll reply by email.</p>
+            <p>Email us and we'll write back.</p>
+            <!-- A plain email link: nothing typed here passes through an outside form service (security review 2026-11-18). -->
+            <div class="card__actions">
+              <a class="btn btn--cta" href="mailto:support@eyewire.org?subject=Citizen%20Neuroscience%20support%20request">Email support@eyewire.org</a>
             </div>
           </div>
 
@@ -177,64 +159,5 @@
       </div>
     </footer>
 
-    <script>
-      (function () {
-        var form = document.getElementById('contactForm');
-        if (!form) return;
-        var statusEl = document.getElementById('cf-status');
-        var submitBtn = document.getElementById('cf-submit');
-        // Assembled at runtime so the address isn't a plain-text literal for scrapers.
-        var ENDPOINT = 'https://formsubmit.co/ajax/' + ['support', 'eyewire.org'].join('@');
-
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var name = document.getElementById('cf-name').value.trim();
-          var email = document.getElementById('cf-email').value.trim();
-          var message = document.getElementById('cf-message').value.trim();
-          if (!message) { statusEl.textContent = 'Please add a message first.'; return; }
-          if (form._honey && form._honey.value) return; // bot trap
-
-          submitBtn.disabled = true;
-          var label = submitBtn.textContent;
-          submitBtn.textContent = 'Sending…';
-          statusEl.textContent = '';
-
-          fetch(ENDPOINT, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({
-              name: name,
-              email: email,
-              message: message,
-              _subject: 'Citizen Neuroscience, support request',
-              _template: 'table',
-              _captcha: 'false'
-            })
-          })
-            .then(function (r) { return r.json().catch(function () { return {}; }); })
-            .then(function (d) {
-              if (d && (d.success === true || d.success === 'true')) {
-                form.reset();
-                var successEl = document.getElementById('contactSuccess');
-                if (successEl) {
-                  form.hidden = true;
-                  successEl.hidden = false;
-                } else {
-                  statusEl.textContent = "Thanks, your message is on its way. We'll reply by email.";
-                }
-              } else {
-                statusEl.innerHTML = "We couldn't send that just now. Please try again, or reach us on the <a href='https://discuss.flywire.ai/' target='_blank' rel='noreferrer'>community forum</a>.";
-              }
-            })
-            .catch(function () {
-              statusEl.innerHTML = "We couldn't send that just now. Please try again, or reach us on the <a href='https://discuss.flywire.ai/' target='_blank' rel='noreferrer'>community forum</a>.";
-            })
-            .finally(function () {
-              submitBtn.disabled = false;
-              submitBtn.textContent = label;
-            });
-        });
-      })();
-    </script>
 </body>
 </html>
