@@ -12,6 +12,8 @@
 
 ## Blog
 - [All posts](https://connectome.quest/blog/) ([RSS](https://connectome.quest/blog/feed.xml))
+- [You're invited: Retina Citizen Science Symposium, December 10](https://connectome.quest/blog/retina-citizen-science-symposium/): Join us online on Thursday, December 10 at 10 am Eastern (3 pm GMT) to learn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II.
+- [Watch the MEC Symposium, and join us for the Retina Symposium on December 10](https://connectome.quest/blog/mec-symposium-recording-and-retina-symposium/): The MEC Symposium recording is on YouTube, and the Retina Citizen Science Symposium is coming up on Thursday, December 10.
 - [What's new in Pyr: week of November 30](https://connectome.quest/blog/whats-new-in-pyr-2026-11-30/): Every update to Pyr from November 30 to December 6, 2026, newest first.
 - [What's new in Pyr: week of November 23](https://connectome.quest/blog/whats-new-in-pyr-2026-11-23/): Every update to Pyr from November 23 to 29, 2026, newest first.
 - [Lost Fragments 2.0: The Glia Strike Back](https://connectome.quest/blog/lost-fragments-2-the-glia-strike-back/): The lab's full list of 11,605 untraced retina fragments is in Pyr, played from the center of the retina outward. Plus a new way to tag glia.

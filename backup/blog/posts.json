@@ -1,5 +1,31 @@
 [
   {
+    "id": 33,
+    "slug": "retina-citizen-science-symposium",
+    "title": "You're invited: Retina Citizen Science Symposium, December 10",
+    "summary": "Join us online on Thursday, December 10 at 10 am Eastern (3 pm GMT) to learn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II.",
+    "body": "You're invited to the Retina Citizen Science Symposium, an online event about the new mouse retina dataset that citizen scientists are mapping in EyeWire II.\r\n\r\n**Thursday, December 10, 2026, 10:00 am Eastern (3:00 pm GMT), online**\r\n\r\n[RSVP here](https://connectome.quest/retina-symposium/) and we will email you the link to join. You can send your questions about the retina or connectomics when you RSVP.\r\n\r\n### Ten thousand bipolar cells\r\n\r\nBipolar cells carry the signal from the photoreceptors to the ganglion cells that send it to the brain. In October 2026 the citizen scientists of EyeWire II finished proofreading their 10,000th bipolar cell.\r\n\r\nYou can explore 981 of them in 3D, in the order they were proofread. Press play to watch it as a film, drag to turn the cells, and point at a cell to see who proofread it.\r\n\r\n[Open the bipolar cell model](https://amyleesterling.github.io/retina/bipolars/)\r\n\r\n### More than a hundred kinds of neuron\r\n\r\nThe retina is not one kind of neuron but more than a hundred. So far there is a proofread example of each of 117 types: 15 bipolar, 1 horizontal, 64 amacrine and 37 ganglion cell types.\r\n\r\nSome of these cells also had their activity recorded with calcium imaging before they were reconstructed in 3D, cell by cell.\r\n\r\n@[youtube](8phgjay5Jm0)\r\n\r\n### Get ready\r\n\r\nNew to the retina? These two posts are a good place to start.\r\n\r\n- [How do we see?](https://connectome.quest/blog/how-do-we-see/)\r\n- [Guide to mapping bipolar cells](https://connectome.quest/blog/guide-to-mapping-bipolar-cells-bcs/)\r\n\r\nMissed the MEC Symposium in November? [Watch the recording](https://connectome.quest/symposium/).\r\n\r\nWe hope to see you on December 10. For science!",
+    "cover_url": "https://connectome.quest/assets/images/e2_banner.jpg",
+    "author_name": "Amy R. Sterling",
+    "status": "published",
+    "published_at": "2026-12-01T16:28:09.382513+00:00",
+    "updated_at": "2026-12-01T16:28:09.382513+00:00",
+    "created_at": "2026-12-01T16:28:09.382513+00:00"
+  },
+  {
+    "id": 32,
+    "slug": "mec-symposium-recording-and-retina-symposium",
+    "title": "Watch the MEC Symposium, and join us for the Retina Symposium on December 10",
+    "summary": "The MEC Symposium recording is on YouTube, and the Retina Citizen Science Symposium is coming up on Thursday, December 10.",
+    "body": "Thank you to everyone who joined the MEC Symposium on November 18 and sent questions! If you missed it, or want to watch it again, the recording is now on YouTube.\r\n\r\n@[youtube](yHd0-jLelvc)\r\n\r\n### What is MEC?\r\n\r\nThe medial entorhinal cortex (MEC) sits between the hippocampus and the rest of the cortex. Much of what the hippocampus learns about the world arrives through it.\r\n\r\nMEC is home to grid cells, neurons that fire in a repeating triangular pattern as an animal moves around, like a map drawn inside the brain. Their discovery shared the 2014 Nobel Prize in Physiology or Medicine.\r\n\r\nPlayers in Pyr are proofreading MEC neurons now, one cell at a time, to help work out how this circuit is wired. New to MEC? Start with [Mapping MEC](https://connectome.quest/blog/mapping-mec/).\r\n\r\nNot in Pyr yet? [Request early access](https://connectome.quest/access.html#request) and we will email you when you are in.\r\n\r\n### Up next: Retina Citizen Science Symposium\r\n\r\n**Thursday, December 10, 2026, 10:00 am Eastern (3:00 pm GMT), online**\r\n\r\nLearn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II. In October, players finished proofreading their 10,000th bipolar cell, and there is a lot to celebrate. Bring your questions, or send them ahead when you RSVP.\r\n\r\n[RSVP for the Retina Symposium](https://connectome.quest/retina-symposium/) and we will email you the link to join.\r\n\r\nFor science!",
+    "cover_url": "https://connectome.quest/assets/images/mec-banner-hero.jpg",
+    "author_name": "Amy R. Sterling",
+    "status": "published",
+    "published_at": "2026-12-01T16:08:42.250046+00:00",
+    "updated_at": "2026-12-01T16:08:42.250046+00:00",
+    "created_at": "2026-12-01T16:08:42.250046+00:00"
+  },
+  {
     "id": 31,
     "slug": "whats-new-in-pyr-2026-11-30",
     "title": "What's new in Pyr: week of November 30",

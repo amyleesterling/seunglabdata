@@ -6,7 +6,51 @@
     <atom:link href="https://connectome.quest/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>What is new in Pyr and the other brain mapping projects of the Seung Lab, Princeton University.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 19:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:28:09 GMT</lastBuildDate>
+    <item>
+      <title>You're invited: Retina Citizen Science Symposium, December 10</title>
+      <link>https://connectome.quest/blog/retina-citizen-science-symposium/</link>
+      <guid isPermaLink="true">https://connectome.quest/blog/retina-citizen-science-symposium/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:28:09 GMT</pubDate>
+      <dc:creator>Amy R. Sterling</dc:creator>
+      <description>Join us online on Thursday, December 10 at 10 am Eastern (3 pm GMT) to learn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II.</description>
+      <content:encoded><![CDATA[<p>You're invited to the Retina Citizen Science Symposium, an online event about the new mouse retina dataset that citizen scientists are mapping in EyeWire II.</p>
+<p><strong>Thursday, December 10, 2026, 10:00 am Eastern (3:00 pm GMT), online</strong></p>
+<p><a href="https://connectome.quest/retina-symposium/" target="_blank" rel="noopener noreferrer">RSVP here</a> and we will email you the link to join. You can send your questions about the retina or connectomics when you RSVP.</p>
+<h3 id="ten-thousand-bipolar-cells">Ten thousand bipolar cells<a class="blog-anchor" href="#ten-thousand-bipolar-cells" aria-label="Link to this section" title="Link to this section">#</a></h3>
+<p>Bipolar cells carry the signal from the photoreceptors to the ganglion cells that send it to the brain. In October 2026 the citizen scientists of EyeWire II finished proofreading their 10,000th bipolar cell.</p>
+<p>You can explore 981 of them in 3D, in the order they were proofread. Press play to watch it as a film, drag to turn the cells, and point at a cell to see who proofread it.</p>
+<p class="blog-post__cta"><a class="blog-post__button" href="https://amyleesterling.github.io/retina/bipolars/" target="_blank" rel="noopener noreferrer">Open the bipolar cell model</a></p>
+<h3 id="more-than-a-hundred-kinds-of-neuron">More than a hundred kinds of neuron<a class="blog-anchor" href="#more-than-a-hundred-kinds-of-neuron" aria-label="Link to this section" title="Link to this section">#</a></h3>
+<p>The retina is not one kind of neuron but more than a hundred. So far there is a proofread example of each of 117 types: 15 bipolar, 1 horizontal, 64 amacrine and 37 ganglion cell types.</p>
+<p>Some of these cells also had their activity recorded with calcium imaging before they were reconstructed in 3D, cell by cell.</p>
+<div class="blog-post__video"><iframe src="https://www.youtube-nocookie.com/embed/8phgjay5Jm0" title="YouTube video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<h3 id="get-ready">Get ready<a class="blog-anchor" href="#get-ready" aria-label="Link to this section" title="Link to this section">#</a></h3>
+<p>New to the retina? These two posts are a good place to start.</p>
+<ul><li><a href="https://connectome.quest/blog/how-do-we-see/" target="_blank" rel="noopener noreferrer">How do we see?</a></li><li><a href="https://connectome.quest/blog/guide-to-mapping-bipolar-cells-bcs/" target="_blank" rel="noopener noreferrer">Guide to mapping bipolar cells</a></li></ul>
+<p>Missed the MEC Symposium in November? <a href="https://connectome.quest/symposium/" target="_blank" rel="noopener noreferrer">Watch the recording</a>.</p>
+<p>We hope to see you on December 10. For science!</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Watch the MEC Symposium, and join us for the Retina Symposium on December 10</title>
+      <link>https://connectome.quest/blog/mec-symposium-recording-and-retina-symposium/</link>
+      <guid isPermaLink="true">https://connectome.quest/blog/mec-symposium-recording-and-retina-symposium/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:08:42 GMT</pubDate>
+      <dc:creator>Amy R. Sterling</dc:creator>
+      <description>The MEC Symposium recording is on YouTube, and the Retina Citizen Science Symposium is coming up on Thursday, December 10.</description>
+      <content:encoded><![CDATA[<p>Thank you to everyone who joined the MEC Symposium on November 18 and sent questions! If you missed it, or want to watch it again, the recording is now on YouTube.</p>
+<div class="blog-post__video"><iframe src="https://www.youtube-nocookie.com/embed/yHd0-jLelvc" title="YouTube video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<h3 id="what-is-mec">What is MEC?<a class="blog-anchor" href="#what-is-mec" aria-label="Link to this section" title="Link to this section">#</a></h3>
+<p>The medial entorhinal cortex (MEC) sits between the hippocampus and the rest of the cortex. Much of what the hippocampus learns about the world arrives through it.</p>
+<p>MEC is home to grid cells, neurons that fire in a repeating triangular pattern as an animal moves around, like a map drawn inside the brain. Their discovery shared the 2014 Nobel Prize in Physiology or Medicine.</p>
+<p>Players in Pyr are proofreading MEC neurons now, one cell at a time, to help work out how this circuit is wired. New to MEC? Start with <a href="https://connectome.quest/blog/mapping-mec/" target="_blank" rel="noopener noreferrer">Mapping MEC</a>.</p>
+<p>Not in Pyr yet? <a href="https://connectome.quest/access.html#request" target="_blank" rel="noopener noreferrer">Request early access</a> and we will email you when you are in.</p>
+<h3 id="up-next-retina-citizen-science-symposium">Up next: Retina Citizen Science Symposium<a class="blog-anchor" href="#up-next-retina-citizen-science-symposium" aria-label="Link to this section" title="Link to this section">#</a></h3>
+<p><strong>Thursday, December 10, 2026, 10:00 am Eastern (3:00 pm GMT), online</strong></p>
+<p>Learn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II. In October, players finished proofreading their 10,000th bipolar cell, and there is a lot to celebrate. Bring your questions, or send them ahead when you RSVP.</p>
+<p><a href="https://connectome.quest/retina-symposium/" target="_blank" rel="noopener noreferrer">RSVP for the Retina Symposium</a> and we will email you the link to join.</p>
+<p>For science!</p>]]></content:encoded>
+    </item>
     <item>
       <title>Lost Fragments 2.0: The Glia Strike Back</title>
       <link>https://connectome.quest/blog/lost-fragments-2-the-glia-strike-back/</link>
