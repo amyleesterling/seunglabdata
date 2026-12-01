@@ -22,8 +22,9 @@
   <link rel="apple-touch-icon" href="assets/images/favicon-pyr.png" />
   <link rel="stylesheet" href="styles.css?v=b6a3a802" />
   <style>
-    /* MEC Symposium notice, shown until the event ends (Nov 18, 2026, 16:00 UTC).
-       The MEC render with the same circuit panel as connectome.quest/symposium/. */
+    /* Symposium notice, shown until the event ends (now the Retina one, Dec 10, 2026, 16:00 UTC).
+       The event's render with the same circuit panel as its page, connectome.quest/retina-symposium/. */
+    .symnote__past{ margin: 12px 0 0; color: rgba(255,255,255,.62); font-size: 14px; }
     .symnote{ position: relative; overflow: hidden; margin: clamp(32px, 5vw, 56px) 0 0; padding: clamp(28px, 4vw, 48px);
       border: 1px solid var(--line); border-radius: var(--radius); background: #000; display: flex; justify-content: center; }
     .symnote[hidden]{ display: none; }
@@ -91,23 +92,25 @@
 
     <main class="wrap">
 
-    <!-- MEC Symposium notice: the script below shows it until the event ends, Nov 18, 2026 -->
-    <section class="symnote" id="symnote" aria-label="MEC Symposium" hidden>
-      <img src="/assets/images/mec-banner-hero.jpg" alt="Hundreds of reconstructed neurons from the medial entorhinal cortex, in blue, green and pink." />
+    <!-- Retina Citizen Science Symposium notice (Ames 2026-12-01, after the MEC one):
+         the script below shows it until the event ends, Dec 10, 2026 -->
+    <section class="symnote" id="symnote" aria-label="Retina Citizen Science Symposium" hidden>
+      <img src="/assets/images/e2_banner.jpg" alt="Reconstructed neurons from the mouse retina in EyeWire II, their branches in many colors on black." />
       <div class="symnote__box">
         <span class="symnote__corner symnote__corner--tl" aria-hidden="true"></span><span class="symnote__corner symnote__corner--tr" aria-hidden="true"></span><span class="symnote__corner symnote__corner--bl" aria-hidden="true"></span><span class="symnote__corner symnote__corner--br" aria-hidden="true"></span>
         <p class="hero__eyebrow">Online event · RSVP</p>
-        <h2>MEC Symposium</h2>
-        <p class="symnote__lede">A short talk on the medial entorhinal cortex, the brain region Pyr players are mapping now, then your questions.</p>
+        <h2>Retina Citizen Science Symposium</h2>
+        <p class="symnote__lede">Learn about the new mouse retina dataset that citizen scientists are mapping in EyeWire II, and bring your questions.</p>
         <div class="symnote__row">
-          <p class="symnote__when">Wednesday, November 18 &nbsp;·&nbsp; 10:00 am Eastern <span>(3:00 pm GMT)</span></p>
-          <a class="btn btn--cta" href="/symposium/">RSVP</a>
+          <p class="symnote__when">Thursday, December 10 &nbsp;·&nbsp; 10:00 am Eastern <span>(3:00 pm GMT)</span></p>
+          <a class="btn btn--cta" href="/retina-symposium/">RSVP</a>
         </div>
+        <p class="symnote__past">Missed the MEC Symposium? <a href="/symposium/">Watch the recording</a></p>
       </div>
     </section>
     <script>
-      // Shown until the symposium ends (11 am Eastern, 16:00 UTC, Nov 18, 2026), then never again.
-      if (Date.now() < Date.parse('2026-11-18T16:00:00Z')) document.getElementById('symnote').hidden = false;
+      // Shown until the symposium ends (11 am Eastern, 16:00 UTC, Dec 10, 2026), then never again.
+      if (Date.now() < Date.parse('2026-12-10T16:00:00Z')) document.getElementById('symnote').hidden = false;
     </script>
 
     <!-- Citizen Science section -->

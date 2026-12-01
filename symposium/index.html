@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MEC Symposium RSVP | Map the Brain</title>
-  <meta name="description" content="Join us online on Wednesday, November 18, 2026 at 10 am Eastern (3 pm GMT) for a short talk on the medial entorhinal cortex in Pyr, followed by Q&amp;A." />
-  <meta property="og:title" content="MEC Symposium, November 18" />
-  <meta property="og:description" content="A short talk on the medial entorhinal cortex in Pyr, then your questions. Wednesday, November 18, 10 am Eastern, 3 pm GMT." />
+  <title>MEC Symposium: watch the recording | Map the Brain</title>
+  <meta name="description" content="The MEC Symposium was held online on November 18, 2026: a short talk on the medial entorhinal cortex in Pyr, followed by Q&amp;A. Watch the recording on YouTube." />
+  <meta property="og:title" content="MEC Symposium: watch the recording" />
+  <meta property="og:description" content="A short talk on the medial entorhinal cortex in Pyr, then players' questions. Held November 18, 2026. Watch the recording on YouTube." />
   <meta property="og:image" content="https://connectome.quest/assets/images/mec-banner-hero.jpg" />
   <link rel="icon" type="image/png" href="/assets/images/favicon-pyr.png" />
   <link rel="apple-touch-icon" href="/assets/images/favicon-pyr.png" />
@@ -50,8 +50,23 @@
     .sym__when{ margin: 18px 0 0; padding-top: 16px; border-top: 1px solid rgba(126,224,255,.18); color: #eaf6ff; font-size: 16px; font-weight: 600; letter-spacing: .01em; }
     .sym__when span{ color: rgba(255,255,255,.62); font-weight: 400; }
     .sym__go{ margin-top: 20px; }
-    /* on desktop the RSVP form sits right under the banner, so the button only shows on phones */
-    @media (min-width: 821px){ .sym__go{ display: none; } }
+    /* the event has passed (Ames 2026-12-01): the recording, loaded from YouTube only on a click */
+    .sym__film{ position: relative; overflow: hidden; border-radius: 8px; border: 1px solid rgba(74,158,255,.28); background: #090B10; aspect-ratio: 16 / 9; }
+    .sym__film iframe, .sym__film img{ position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; display: block; }
+    .sym__film button{ position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+    .sym__film button span{ position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+      background: rgba(5,9,20,.78); border: 1px solid rgba(126,224,255,.6); box-shadow: 0 0 24px rgba(126,224,255,.25); }
+    .sym__film button span::after{ content: ""; position: absolute; left: 26px; top: 21px; border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #eaf6ff; }
+    .sym__film button:hover span, .sym__film button:focus-visible span{ border-color: #7ee0ff; }
+    .sym__film button:focus-visible{ outline: none; }
+    .sym__card .btn{ margin-top: 18px; padding: 10px 18px; font-size: 14px; }
+    .sym__card .signin-hint{ font-size: 14px; }
+    /* the next event, one row under the two cards */
+    .sym__next{ margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 14px 28px; flex-wrap: wrap; }
+    .sym__next .hero__eyebrow{ margin-bottom: 8px; }
+    .sym__next h2{ margin-bottom: 6px; }
+    .sym__next p{ margin: 0; }
+    .sym__next .btn{ margin-top: 0; }
     .sym__grid{ display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; margin-top: 28px; align-items: start; }
     /* The cards are cut like Pyr's layer tabs and Lantern bar (ng-extend
        ng-override.css, LanternBar.vue): a long diagonal top right, a short one
@@ -166,11 +181,11 @@
       <div class="sym__box">
         <svg class="sym__circuit" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke-width="2" fill="none" stroke-linecap="square"><path d="M40 80 H180 V160 H280 V100 H400"/><path d="M40 240 H140 V340 H260 V280 H380 V360"/><path d="M120 480 H320 V560 H440"/><path d="M60 700 H200 V780 H340 V720 H460"/><path d="M40 880 H260 V940"/><path d="M520 60 V200 H680 V120 H820"/><path d="M540 320 H760 V440 H900"/><path d="M520 580 V720 H680"/><path d="M540 820 H720 V900 H860"/><path d="M960 80 H1140 V200"/><path d="M980 280 H1180 V380 H1300 V440"/><path d="M960 540 V680 H1100 V620 H1240"/><path d="M980 800 H1140 V900 H1260"/><path d="M1340 80 V220 H1500"/><path d="M1340 360 H1500"/><path d="M1380 480 V620 H1540 V700"/><path d="M1340 820 H1480 V940"/></g><g stroke-width="2.4" fill="none" stroke-linecap="square"><path class="lit" d="M40 240 H140 V340 H260 V280 H380 V360"/><path class="lit" d="M540 320 H760 V440 H900"/><path class="lit" d="M980 280 H1180 V380 H1300 V440"/></g></svg>
         <span class="sym__corner sym__corner--tl" aria-hidden="true"></span><span class="sym__corner sym__corner--tr" aria-hidden="true"></span><span class="sym__corner sym__corner--bl" aria-hidden="true"></span><span class="sym__corner sym__corner--br" aria-hidden="true"></span>
-        <p class="hero__eyebrow">Symposium · RSVP</p>
+        <p class="hero__eyebrow">Symposium · Recording</p>
         <h1>MEC Symposium</h1>
-        <p class="hero__lede">A short talk on the medial entorhinal cortex, the brain region Pyr players are mapping now, followed by your questions about MEC and connectomics.</p>
-        <p class="sym__when">Wednesday, November 18 &nbsp;·&nbsp; 10:00 am Eastern <span>(3:00 pm GMT)</span></p>
-        <a class="btn btn--cta sym__go" href="#rsvp">RSVP</a>
+        <p class="hero__lede">A short talk on the medial entorhinal cortex, the brain region Pyr players are mapping now, followed by players' questions about MEC and connectomics.</p>
+        <p class="sym__when">This event has passed <span>&nbsp;·&nbsp; held Wednesday, November 18, 2026</span></p>
+        <a class="btn btn--cta sym__go" href="https://www.youtube.com/watch?v=yHd0-jLelvc" target="_blank" rel="noreferrer">Watch the recording</a>
       </div>
     </div>
   </header>
@@ -178,60 +193,34 @@
   <main class="wrap sym">
 
     <div class="sym__grid">
-      <section class="sym__card" aria-labelledby="when">
-        <h2 id="when">When and where</h2>
-        <dl class="sym__facts">
-          <dt>Date</dt>
-          <dd>Wednesday, November 18, 2026</dd>
-          <dt>Time</dt>
-          <dd>10:00 am Eastern Time (EST)<br />3:00 pm GMT<span class="sym__local" id="localTime"></span></dd>
-          <dt>Where</dt>
-          <dd>Online</dd>
-          <dt>Format</dt>
-          <dd>About a 10 minute presentation, followed by Q&amp;A</dd>
-          <dt>Recording</dt>
-          <dd>The session will be recorded and posted on YouTube</dd>
-        </dl>
-        <p>RSVP and we will email you the link to join before the event.</p>
-        <div class="sym__cal">
-          <a href="#" id="icsLink" download="mec-symposium.ics">Add to your calendar (.ics)</a>
-          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MEC%20Symposium&amp;dates=20261118T150000Z%2F20261118T160000Z&amp;details=RSVP%20at%20https%3A%2F%2Fconnectome.quest%2Fsymposium%2F%20to%20get%20the%20link%20to%20join." target="_blank" rel="noreferrer">Add to Google Calendar</a>
+      <section class="sym__card" aria-labelledby="watch">
+        <h2 id="watch">Watch the recording</h2>
+        <div class="sym__film" id="ytMec">
+          <img src="https://i.ytimg.com/vi/yHd0-jLelvc/hqdefault.jpg" alt="" loading="lazy" />
+          <button type="button" aria-label="Play the MEC Symposium recording on YouTube"><span></span></button>
         </div>
+        <p>The MEC Symposium was held online on Wednesday, November 18, 2026: about a 10 minute presentation on the medial entorhinal cortex, followed by Q&amp;A. Thank you to everyone who joined and sent questions.</p>
+        <a class="btn" href="https://www.youtube.com/watch?v=yHd0-jLelvc" target="_blank" rel="noreferrer">Watch on YouTube ↗</a>
       </section>
 
-      <section class="sym__card" aria-labelledby="rsvp">
-        <h2 id="rsvp">RSVP</h2>
-        <form id="rsvpForm" novalidate>
-          <label>
-            <span>Name</span>
-            <input id="rsvpName" name="name" type="text" autocomplete="name" maxlength="120" required />
-          </label>
-          <label>
-            <span>Email</span>
-            <input id="rsvpEmail" name="email" type="email" autocomplete="email" maxlength="254" required />
-          </label>
-          <label>
-            <span>Pyr username <em>(optional)</em></span>
-            <input id="rsvpUsername" name="username" type="text" autocomplete="username" maxlength="40" autocapitalize="off" spellcheck="false" />
-          </label>
-          <label>
-            <span>Do you have any questions about MEC or connectomics? <em>(optional)</em></span>
-            <textarea id="rsvpQuestion" name="question" maxlength="2000" placeholder="We will try to answer them in the Q&amp;A."></textarea>
-          </label>
-          <!-- bot trap -->
-          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;" />
-          <div class="sym__foot">
-            <button class="btn btn--cta" id="rsvpSubmit" type="submit">RSVP</button>
-            <p class="sym__status" id="rsvpStatus" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-        <div class="sym__done" id="rsvpDone" hidden>
-          <img src="/assets/images/nurro-subscribe.png" alt="Nurro, the connectome cat, holding up a little heart" />
-          <h3>You're on the list!</h3>
-          <p class="sym__status">See you on Wednesday, November 18. We will email you the link to join.</p>
-        </div>
+      <section class="sym__card" aria-labelledby="about">
+        <h2 id="about">About MEC</h2>
+        <p style="margin-top:0">The medial entorhinal cortex (MEC) sits between the hippocampus and the rest of the cortex. Much of what the hippocampus learns about the world arrives through it.</p>
+        <p>MEC is home to grid cells, neurons that fire in a repeating triangular pattern as an animal moves around, like a map drawn inside the brain. Their discovery shared the 2014 Nobel Prize in Physiology or Medicine.</p>
+        <p>Players in Pyr are proofreading MEC neurons now, one cell at a time, to help work out how this circuit is wired. Pyr is invite only for the moment. Ask to join and we will email you when you are in.</p>
+        <a class="btn btn--cta" href="/access.html#request">Request early access</a>
+        <p class="signin-hint">Already have access? <a href="/play/">Sign in here</a></p>
       </section>
     </div>
+
+    <section class="sym__card sym__next" aria-labelledby="next">
+      <div>
+        <p class="hero__eyebrow">Next symposium</p>
+        <h2 id="next">Retina Citizen Science Symposium</h2>
+        <p>Thursday, December 10, 2026 &nbsp;·&nbsp; 10:00 am Eastern (3:00 pm GMT) &nbsp;·&nbsp; Online</p>
+      </div>
+      <a class="btn btn--cta" href="/retina-symposium/">RSVP</a>
+    </section>
 
     <section class="sym__card sym__brain" aria-labelledby="brain">
       <div class="sym__brainpic" id="brainView">
@@ -255,26 +244,18 @@
 
   <script>
     (function () {
-      var START = new Date('2026-11-18T15:00:00Z');
-
-      // The time where the visitor is, when that is neither Eastern nor GMT.
-      try {
-        var zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        if (zone && !/^(America\/(New_York|Toronto|Detroit|Indiana)|Etc\/(GMT|UTC)|UTC|Europe\/London)/.test(zone)) {
-          var local = START.toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
-          document.getElementById('localTime').textContent = 'Your time: ' + local;
-        }
-      } catch (e) { /* older browser */ }
-
-      // A calendar file made here, so it needs no server.
-      var ics = [
-        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//connectome.quest//MEC Symposium//EN', 'BEGIN:VEVENT',
-        'UID:mec-symposium-20261118@connectome.quest', 'DTSTAMP:20261029T000000Z',
-        'DTSTART:20261118T150000Z', 'DTEND:20261118T160000Z', 'SUMMARY:MEC Symposium',
-        'DESCRIPTION:About a 10 minute presentation on the medial entorhinal cortex\\, followed by Q&A. Recorded for YouTube. RSVP at https://connectome.quest/symposium/ to get the link to join.',
-        'URL:https://connectome.quest/symposium/', 'END:VEVENT', 'END:VCALENDAR', ''
-      ].join('\r\n');
-      document.getElementById('icsLink').href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+      // The recording: YouTube loads only when the film is clicked, from the no cookie address.
+      (function () {
+        var yt = document.getElementById('ytMec');
+        yt.querySelector('button').addEventListener('click', function () {
+          var f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/yHd0-jLelvc?autoplay=1&rel=0';
+          f.title = 'MEC Symposium recording';
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          f.allowFullscreen = true;
+          yt.innerHTML = ''; yt.appendChild(f);
+        });
+      })();
 
       // The live brain: loads when it comes into view on a computer, on a tap on a phone.
       (function () {
@@ -297,50 +278,6 @@
           io.observe(box);
         }
       })();
-
-      var ENDPOINT = 'https://us-central1-eyewire-ii-e4d52.cloudfunctions.net/ewSymposiumRsvp';
-      var form = document.getElementById('rsvpForm');
-      var status = document.getElementById('rsvpStatus');
-      var button = document.getElementById('rsvpSubmit');
-      var sending = false;
-      var fields = form.querySelectorAll('input, textarea');
-      var setSending = function (on) {
-        sending = on;
-        button.disabled = on;
-        button.classList.toggle('is-sending', on);
-        button.textContent = on ? 'Sending' : 'RSVP';
-        form.setAttribute('aria-busy', on ? 'true' : 'false');
-        for (var i = 0; i < fields.length; i++) fields[i].readOnly = on;
-      };
-      var say = function (text, bad) { status.textContent = text; status.className = 'sym__status' + (bad ? ' sym__status--bad' : ''); };
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('rsvpName').value.trim();
-        var email = document.getElementById('rsvpEmail').value.trim();
-        var username = document.getElementById('rsvpUsername').value.trim();
-        var question = document.getElementById('rsvpQuestion').value.trim();
-        if (!name) { say('Please add your name.', true); return; }
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { say('Please check your email address.', true); return; }
-        if (sending) return;
-        setSending(true);
-        say('');
-        // the first RSVP after a quiet spell can wait on a cold server
-        var slow = setTimeout(function () { say('Still sending, one moment.'); }, 6000);
-        fetch(ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name: name, email: email, username: username, question: question, website: form.website.value })
-        })
-          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
-          .then(function (res) {
-            if (!res.ok || !res.j.ok) { say(res.j.error || 'That did not go through. Please try again.', true); return; }
-            form.hidden = true;
-            document.getElementById('rsvpDone').hidden = false;
-          })
-          .catch(function () { say('That did not go through. Please check your connection and try again.', true); })
-          .then(function () { clearTimeout(slow); setSending(false); });
-      });
     })();
   </script>
 </body>
