@@ -3,10 +3,42 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-11-30T21:32:21.862+00:00
+updated: 2026-12-01T21:36:15.038+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Tuesday, December 1
+
+Cilia Quest 2 arrives on Retina, Race the Lab lets you name your cells and celebrates every finish with confetti, and holiday lights brighten Pyr from December 1.
+
+**Cilia Quest 2 on Retina:** Check the centrioles a computer model marked, pick the basal body, then trace the cilium, from the Play box or Quests tab.
+
+**Name your race cells:** Name your Race the Lab cells on the race card, and everyone gets gold confetti when anyone completes a cell.
+
+**Holiday lights:** From December 1, lights line the top bar and deck a Sandbox neuron, and a light bulb button visits it or turns them off.
+
+**Highlight help in pictures:** The i button in the Highlight box now shows what each option does in small moving pictures.
+
+**Fixes and polish:** Mark as Proofread finishes your race cell, the collapsed Cell Library hides with an X, and hand placed Highlight points show in 3D again.
+
+### All 13 updates
+
+- **Phone top bar, and holiday lights from December 1.** On a phone, the top bar fits when you are signed in, so the profile and leaderboard buttons are no longer cut off. From December 1 to New Year's Day, a string of colored lights hangs along the top bar, and a neuron in the Sandbox is decked with lights. The light bulb button by the chat box opens a card that jumps you to the decked neuron, turns the top bar lights off and on, or turns all the lights out.
+- **Race the Lab: confetti for everyone.** When anyone completes a Race the Lab cell, everyone in the game gets gold confetti and a ribbon saying who did it. Click the ribbon to see the race. A one-time banner celebrates the players who completed the first Race the Lab cells. The Race the Lab card settles down after it opens instead of animating the whole time. The Race the Lab card has a new blue scroll bar.
+- **H closes Highlight, and an easier close button.** A quick tap of H closes Highlight, the same way it opens it. Holding H and clicking still places a point. The close button on the report form is bigger and easier to click, also after your report is sent.
+- **Lost Fragments without Easy, Medium or Hard.** Fragments no longer say Easy, Medium or Hard on the bar or in My Cells. You still pick a group in the full view.
+- **Race the Lab: finishing your cell.** Mark as Proofread in the Delta menu now finishes your Race the Lab cell too. Before, the race still showed it in progress. Thanks to Krzysztof Kruk for the report. Map it puts the cell in My Cells and opens it. Thanks to Nseraf for the report. If you press Mark complete before picking how the cell ended, the choices light up. Nurro flies to the end of the Pyr bar when Race the Lab opens.
+- **Highlight in pictures, and a report form you can read.** The i button in the Highlight box shows what each option does, in small moving pictures. In Highlight's Chain mode only the newest point keeps its gem, so the cell stays in view. Highlight no longer leaves a path finding error on screen when the stretch was marked anyway. The report form has bigger text in a wider box. The report form closes again after you press F9 while it is open. F9 says it is taking a screenshot right away, holds the page for less time, and its pictures are cleaner.
+- **Hide the collapsed Cell Library while you play.** The collapsed Cell Library has an X while you play. The pill in the top bar brings it back, and you keep playing. A Lost Fragment you have held for a while no longer says Easy.
+- **Your points show in 3D again.** Points you place by hand in a Highlight layer, such as Checked, show in 3D as well as in 2D.
+- **Cilia Quest 2.** Cilia Quest 2 is on Retina: a computer model marked each cell's centrioles. You check them, say which is the basal body, then trace the cilium. Find it on the Cilia Quest card in the Play box, or in the Cell Library's Quests tab. It counts on the Quests leaderboard. What's the difference? lets you scroll through a real cell to tell the basal body from the daughter centriole. Moving the slim quest bar no longer opens or closes the Submit form, and your choices in it stay. The Quest complete card shows your count for that quest and your quests of all time.
+- **Race the Lab: name your cells.** Name your own Race the Lab cells right on the race card: click Name it and type. Everyone sees the name once the cell is complete. The race card lights up the completed cells as it opens, and a light runs around a card when you point at it. When someone completes a race cell, a small banner says who did it and how many of the 18 cells are done.
+- **Race the Lab: Nurro has jets.** Nurro now flies straight down the Race the Lab lane with two little jets.
+- **A steady Play button.** The big Play button in the Sandbox no longer pulses. It still glows when you point at it.
+- **Race the Lab: nicknames up top.** A Race the Lab cell with a nickname now wears it as its title, with the Mystery number under it. Icons on each card jump to the cell or copy its ID, and both use the newest ID of the cell. A cell type somebody gave the cell shows as a label on its card.
+
+*Players made 2,048 edits and completed 36 cells.*
 
 ## Monday, November 30
 
@@ -22,7 +54,7 @@ Race the Lab is here: complete and name 18 Mystery Cells before the Princeton Tr
 
 **Faster 3D view:** Cells in view load first, and a new 3D in view only setting loads the rest as you turn toward them.
 
-### All 9 updates
+### All 10 updates
 
 - **Cyber Monday quests and new chat emoji.** Black Friday is extended: every quest from Friday through Cyber Monday counts twice on the Quests leaderboard, until midnight Eastern tonight. The Black Friday Champions notification shows the top questers on a podium, with a button that takes you straight to Quests. Chat has two new emoji to pick from: 😭 and 💀.
 - **Fixes for merges, Lost Fragments and finishing cells.** Removing a half-placed merge from the merge queue no longer turns the views black. In Lost Fragments, Check that cell now accepts the other cell after you merge the piece into it. Glia you tag in Lost Fragments now count on the Quests leaderboard and your profile. Outside Play, Mark complete finishes your cell without claiming a new one. Play still takes you to your next cell. Right-click the Play button to hide it until you reload. Big announcement pop-ups now fit any screen, with the Play button always in reach.
@@ -33,6 +65,7 @@ Race the Lab is here: complete and name 18 Mystery Cells before the Princeton Tr
 - **Race the Lab, easier to follow.** Map it now makes the race cell your Active cell, and in the Cell Library a Race the Lab cell has a gold badge with its Mystery Cell number. Jump flies you to a race cell to look before you claim it, and How to race lists the steps in order.
 - **Datasets Unlocked: FlyWire and BANC years.** FlyWire shows 2024 and BANC 2025 under their emblems.
 - **Race the Lab card fix, and your emblem order.** The Race the Lab card no longer opens tiny in some browsers. The order you drag your Datasets Unlocked emblems into is saved to your profile, so everyone sees them that way.
+- **Pop-ups with the top bar hidden.** With the top bar set to hide until you point at it, Race the Lab, the Play card and other pop-ups open at full size again instead of tiny.
 
 *Players made 3,469 edits and completed 86 cells.*
 
