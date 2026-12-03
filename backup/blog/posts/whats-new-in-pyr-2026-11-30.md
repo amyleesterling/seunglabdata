@@ -3,10 +3,53 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-12-01T21:36:15.038+00:00
+updated: 2026-12-02T21:36:21.556+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Wednesday, December 2
+
+Visit the Science Fair to see all 18 Race the Lab cells on Retina, race a cell together as a Race Team, and catch the Race the Lab Awards hosted by Nurro.
+
+**Visit the Science Fair:** See all 18 race cells on Retina with labels for name, type and status, then take a screenshot or share a link.
+
+**Race a cell together:** Join or start a Race Team on a cell, share one Highlight box, see teammates as colored orbs, and share the credit.
+
+**The Race the Lab Awards:** When the race ends, Nurro hosts the awards with the final score, the podium and the Race the Lab Achievement.
+
+**Smarter Highlight colors:** Each Highlight color keeps its own settings, any color can be dimmed, and the new Point click drops plain points.
+
+**Cilia Quest updates:** Quest cells now have nicknames like Fantastic Willow, and Cilia Quest 2 lets you name each centriole in one step.
+
+### All 24 updates
+
+- **Cell Library fixes.** A newly claimed cell no longer shows the marks from the cell you finished before it, and claiming takes you to the cell. In the collapsed Cell Library, the cell and its buttons no longer overlap: the buttons move to their own line when there is little room.
+- **A shorter report form.** The two checkboxes say Attach a link to my view and Attach console errors. Point at one for the details. The tip about the screenshot key goes away after you have seen it twice or used the key. Point at Screenshot to see the keys. A message on the collapsed Cell Library can be closed again while you play.
+- **Race the Lab cards and split fragments.** On the Race the Lab cards, the cell type is now plain blue text and short enough to fit, like Starburst Amacrine. A Lost Fragment that split can now list up to 50 other cells, up from 20.
+- **Visit the Science Fair.** Visit the Science Fair, the new button on the Race the Lab card, shows all 18 race cells together on Retina, each in its own color. The Starship flies over the cells and drops a label on each one with its name, its cell type, its status and who did it. Zoomed out the labels show just the names; hover over one to see the rest, or click it to fly in to that cell. Screenshot in the bar along the bottom saves a picture of the Science Fair, labels and all. Players with the Race the Lab Achievement can visit the Science Fair any time from that Achievement in their profile. Once the race ends, the Race the Lab card and the banner in Play show the results: Citizen science wins!
+- **The Race the Lab Awards.** When Race the Lab ends at 10 am Eastern, Nurro hosts the Race the Lab Awards for everyone in the game: the final score, every racer on the podium, and the Race the Lab Achievement. Missed it? The awards play once the next time you open Pyr, for three days. Nurro posts two lines in chat with buttons that open the Race the Lab results and the Science Fair. The bar along the bottom of the Science Fair now fits on one line.
+- **Share the Science Fair.** Share in the Science Fair bar copies a link that opens the Science Fair, labels and all.
+- **The Science Fair on phones.** On a phone the Science Fair bar fits in one row: Share, a camera for the screenshot, and Done. The All cells button is gone, and labels stay put when the pointer passes over them. Race the Lab picked as your favorite Achievement now shows Visit the Science Fair too. A Science Fair link no longer opens it again on every reload. In a Team or Mentor session, where teammates are updates every second or two.
+- **Lost Fragments: Next skips the taken ones.** In Lost Fragments, Next jumps to the next fragment nobody has completed or claimed yet, skipping your own too. Previous still steps through every one.
+- **Race Team: race a cell together.** On the Race the Lab card, Join the team on a cell someone is working on asks them to let you in. Once they accept, you work on the cell together. Race as a team on an open cell takes it as yours and opens a team that others can join. A race team shares one Highlight box with Checked in green and Help in red, and everyone sees what anyone marks. Teammates show as little glowing orbs of light, and the whole team gets credit when the cell is completed.
+- **Race Team: highlight in the team box.** The race team box has Checked and Help buttons that open Highlight on that mark, and the Follow button is gone.
+- **Team chat keeps its history.** When you join a team, you now see what your teammates said before you came, and reloading the page keeps the team chat.
+- **Race Team: colors for each player.** On a race team you now see your own orb in blue, the captain's orb is gold, and each teammate has their own color. Names in the team box match the color of each player's orb.
+- **Teams: no more flashing, and invites you can take back.** The team's cell no longer flashes black when a teammate's changes arrive. An invitation nobody answers can be taken back with the x beside it, and it goes away by itself after 3 minutes.
+- **Nicknames for quest cells.** Every cell in both Cilia Quests has a nickname, such as Fantastic Willow. Everyone sees the same one, and no two cells share a nickname. The cell type now shows under the nickname, on the quest bar, in the Quests list, and on the Quest complete card. The quest bar no longer turns green when you point at it.
+- **A smoother Science Fair flight.** In the Science Fair the Starship comes out of its portal and flies straight down to the cells, with no stop and turn first. The words on the Visit the Science Fair buttons sit in the middle.
+- **Highlight: clearer Click buttons.** In the Highlight box, Two points, Chain and One click are now separate, easier to read buttons. With One click, the Each way slider is now called Spread.
+- **Race Team: highlights stay with the team.** When a teammate leaves or opens another cell, the highlights they made stay with the team. A captain who reloads gets back everything the team marked while they were away.
+- **Each Highlight color remembers its own settings.** Each Highlight color keeps its own Click, Color reach, Spread and Dim. Any color can be dimmed, not only Checked. Click has a new choice, Point: each click drops a plain point that does not color the cell. Marks: choose + Points for a color, and each click that marks it still highlights and also leaves a point there. Undo takes the point with its mark.
+- **Cilia Quest 2: one click per centriole.** In Cilia Quest 2, each centriole now has four choices in one step: Basal body, Daughter, Unsure, or Not a centriole. If you name both centrioles the same, the other one switches for you. The jump arrow next to each centriole takes you to it.
+- **Science Fair labels open on hover again.** Pointing at a Science Fair label opens it again, without the extra tooltip on top.
+- **Team box: move it, resize it.** Drag the team box by its top line to move it, and drag its bottom right corner to resize it. It stays where you put it. The team box no longer covers your profile and other windows. The Checked and Help buttons fit on smaller screens. Your own orb hides when you zoom in close, so it does not sit on the branch you are looking at.
+- **A cleaner Science Fair bar.** The Science Fair bar no longer shows the complete, in progress and open counts.
+- **Other datasets open in a new tab.** Links that take you to another dataset now open in a new tab, so your work stays where it is: Visit the Science Fair, the Race the Lab buttons, cell links in chat, My Cells, and links, help requests and tags in the Cell Library. A shared Science Fair link now opens the Science Fair. In the bell, three or more missed Today in Pyr updates now fold into one While you were away entry, as they were meant to.
+- **Science Fair labels stay behind boxes.** The Science Fair labels no longer show on top of the report form, the bell or other boxes.
+
+*Players made 1,952 edits and completed 35 cells.*
 
 ## Tuesday, December 1
 
