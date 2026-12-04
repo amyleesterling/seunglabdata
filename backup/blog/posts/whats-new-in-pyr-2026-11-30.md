@@ -3,10 +3,29 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-12-02T21:36:21.556+00:00
+updated: 2026-12-03T21:34:36.465+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Thursday, December 3
+
+Cilia Quest 2 now flies you to each centriole and flips its slices for you, then helps you measure the cilium. Teams also use less network while you are alone.
+
+**Cilia Quest 2 Autopilot:** Pyr flies you to each centriole and flips through its slices, so you just answer with keys 1 to 4, or turn Autopilot off.
+
+**Measure the cilium:** After the last centriole, Pyr takes you to the basal body with the line tool ready and shows the cilium length as you draw.
+
+**New No cilium answer:** Mark a cell that has no cilium with its own answer, and the Submit form now opens by itself when you are done.
+
+**Smaller improvements:** Quest sounds follow the game's sound control, quest cells have new nicknames, and Teams stop sending your position while you are alone.
+
+### All 2 updates
+
+- **Teams are lighter on the network.** While you are alone in a team, Pyr no longer sends where you are. Teammates still see you the moment they join. Thanks to Krzysztof Kruk for the idea.
+- **Cilia Quest 2 flies you through each cell.** In Cilia Quest 2, Pyr now flies you to each centriole and flips through its slices for you. Answer with the keys 1 to 4, one centriole at a time. An Autopilot switch turns the flying on or off. Quest sounds follow the game's sound control, so a muted game stays quiet. After the last centriole, Pyr takes you to the basal body with the line tool ready and shows the cilium's length as you draw it. A cell with no cilium has its own No cilium answer. The Submit form now opens by itself once the cilium is traced or No cilium is picked, and it stays small on the slim bar. Quest cells have new nicknames. When a quest has no cells left to give, it now says so and that more are coming soon.
+
+*Players made 1,796 edits and completed 73 cells.*
 
 ## Wednesday, December 2
 
