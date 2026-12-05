@@ -3,10 +3,31 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-12-03T21:34:36.465+00:00
+updated: 2026-12-04T21:32:07.992+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Friday, December 4
+
+A big green cell from MEC is now a holiday tree you can visit and share, with a new Rainbow lights switch. You can also copy Cilia Quest cells with a click.
+
+**Visit the holiday tree:** Click the Christmas bulb by the chat box, choose See the big tree, ring its ornaments, and share tree links without sign in.
+
+**Rainbow lights switch:** On the holiday lights card, switch the neuron lights between rainbow colors and warm white.
+
+**Copy quest cells:** In the Cilia Quests list, click a cell's nickname or ID to copy it.
+
+**Small fixes:** Settings has a European Union flag, a rare streak flame crash is fixed, and the Race results banner left the Play box.
+
+### All 4 updates
+
+- **Taller notifications.** When you drag the notifications window taller, the list now fills it instead of stopping halfway.
+- **Highlight help with real pictures.** The Highlight help box (the i in Highlight) shows each option on a real Retina bipolar cell. Points dropped with Point now show on the cell in 3D as a gem in their color. A claimed cell's buttons sit beside its name in the collapsed Cell Library instead of on a row of their own.
+- **Copy a quest cell with a click.** In the Cilia Quests list, click a cell's nickname or its ID to copy it. Settings has a European Union flag. Fixed a rare crash in the streak flame's burst. The Race results banner has left the Play box.
+- **Holiday trees.** A big green cell from MEC is dressed as a holiday tree. Click the Christmas bulb beside the chat box and choose See the big tree. Ornaments hang on the tree from December 7, and you can click one to make it ring. Snow falls from December 25. A new Rainbow lights switch on the holiday lights card changes the neuron lights between rainbow colors and warm white. The trees have links to share that open without a sign in. Add /?tree to the game's address for the mouse tree, or /?tree=fly for a fruit fly's tree.
+
+*Players made 727 edits and completed 24 cells.*
 
 ## Thursday, December 3
 
