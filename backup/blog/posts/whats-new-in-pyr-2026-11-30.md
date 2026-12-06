@@ -3,10 +3,43 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-12-04T21:32:07.992+00:00
+updated: 2026-12-05T21:32:12.056+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Saturday, December 5
+
+Cilia Quest 2 gets a slimmer quest bar you can click through step by step, Lost Fragments now show their start point, and community milestones arrive in your notifications as celebrations you can replay.
+
+**Slimmer Cilia Quest 2 bar:** The slim bar shows one step at a time, with C1, C2 and Cilium ticks you can click to go back, and a resizable corner.
+
+**Lost Fragment start points:** Each Lost Fragment shows its start point, with Go to start to fly back there and Copy for the coordinates.
+
+**Celebrations in notifications:** Community milestones now appear as a CONGRATS banner in your notifications, and clicking it plays the celebration again.
+
+**Copy all picked cells:** With several cells picked in the segment list, the copy icon on any of them copies all their IDs.
+
+**Cell scan on tree links:** The holiday tree links open straight on the lit tree, with a Cell scan card showing the cell type, species and where it lives.
+
+### All 14 updates
+
+- **Cells keep loading after a memory scare.** When the tab runs low on memory, images and cells keep loading instead of stopping for a few minutes.
+- **A roomier Play box.** The Play box is wider, and each game's description is shorter, so every line fits on one line. The Race the Lab banner is gone from the Play box. You can still visit the Science Fair from the Race the Lab Achievement on your profile. A light sweeps around a game's border when you point at it.
+- **A slimmer Cilia Quest 2 bar.** In Cilia Quest 2, the slim quest bar now shows one step at a time. C1, C2 and Cilium sit beside Submit and get a tick as you finish each one, so you can see when the cell is ready. Click C1, C2 or Cilium to go back to that step. You can drag the corner of the slim quest bar to resize it. The Cilia Quest 2 list opens faster after you claim or submit a cell. The Quest Complete card shows the cell name big, under one line that says Cilia Quest 2 complete.
+- **Copy all your picked cells.** With several cells picked in the segment list, the copy icon on any of them copies all their IDs. Your claimed cell keeps saving its view after a merge or cut, even with the Cell Library closed.
+- **To soma colors the soma.** Highlight To soma now colors the whole soma along with the way back to it. New pictures in the Highlight help box for Point, To soma, Beyond and Chain.
+- **Community celebrations in your notifications.** A community milestone now shows in your notifications as a small CONGRATS! banner. Click it to play the celebration again, confetti, fireworks and all. The 2,500 Quests celebration now plays. Its link opened a new tab with an error instead. Links inside notifications that lead somewhere in Pyr no longer open a new tab.
+- **Holiday tree links.** The tree links (/?tree and /?tree=fly) now open straight on the lit tree. A short Lighting the tree screen shows while it loads, and nothing else pops up there. A small Cell scan card in the top right of a tree link tells you the cell type, the species and where in the brain the cell lives. Spin the tree is now in the bottom right.
+- **Quest bar says when it is finding your cell.** When you press Play on a Cilia Quest, the slim quest bar now says Finding your next cell while Pyr gets it, instead of saying you have no quest cell yet.
+- **Segment list and MEC Marks fixes.** In the segment list, Shift+click picks every cell from the last one you clicked, even after scrolling the list. On MEC, Marks no longer opens by itself when you place a mark, and lists Checked once the cell has some.
+- **Each Click button explains itself.** In Highlight, each Click button (Two points, Chain, One click, Point) now has its own tooltip saying what it does. On MEC, the Highlight Click row is back with One click (a spot) and Point; the other ways need tracing along the cell, which MEC can't do yet.
+- **Cilia Quest 2: centriole questions and Split, Merged.** A new Cilia Quest 2 cell now opens with both centriole questions waiting for you. C1 and C2 had been showing as already answered Unsure, which skipped you straight to the cilium. The Submit form on Cilia Quests now says what Split and Merged mean, right beside the two buttons. On the slim quest bar, hover over either button to see it.
+- **Cut points count right.** The cut bar counts your red and blue points even when another layer is selected. Clear takes away every cut point, so none stays on screen.
+- **Point moves to Settings.** The Point button in the Highlight box is now off unless you turn it on in Settings, in the new Highlight box. On MEC it stays.
+- **Lost Fragments: the start point.** Each Lost Fragment shows its start point under its name, with Go to start to fly back there and Copy for the coordinates. Your fragment is the piece at its start point: if other cells are merged into it, cut them off. The how to says so too. Next and Previous always put the crosshairs on the new fragment's start point. They could stay on the last fragment's spot.
+
+*Players made 1,412 edits and completed 62 cells.*
 
 ## Friday, December 4
 
