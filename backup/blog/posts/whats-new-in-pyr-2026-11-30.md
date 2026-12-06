@@ -3,10 +3,28 @@ title: "What's new in Pyr: week of November 30"
 summary: "Every update to Pyr from November 30 to December 6, 2026, newest first."
 author: "Nurro"
 published: 2026-11-30T21:32:21.862+00:00
-updated: 2026-12-05T21:32:12.056+00:00
+updated: 2026-12-06T21:32:13.634+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Sunday, December 6
+
+Cilia Quest Submit forms now explain Split and Merged with a new info button, and your claimed cell now opens right where you saved your view.
+
+**Split or Merged explained:** Tap the small i button beside Split and Merged on a Cilia Quest Submit form to see what each means, with a real Split example.
+
+**Claimed cells reopen your view:** The arrow button on your claimed cell opens your saved view, even after the cell was cut, and empty views never overwrite your work.
+
+**Daughter centriole spelled right:** The Daughter centriole layer on Cilia Quest cells is now spelled correctly, and your marks in it stay as they are.
+
+### All 3 updates
+
+- **Cilia Quests: Daughter centriole, spelled right.** The daughter centriole layer on Cilia Quest cells is now spelled Daughter centriole. It read Daugther before. Your marks in it stay as they are, on new cells and on saved work.
+- **Cilia Quests: Split or Merged?.** On a Cilia Quest Submit form, a small i button now sits beside Split and Merged. It opens Split or Merged?, which says what each one means. Split comes with a real example in 3D and in EM, and a button to see that cell yourself. Merged has no picture yet.
+- **Your cell opens where you left it.** The ↗ button on your claimed cell opens your saved view, and stays there even after your cell was cut. A claimed cell says Active, with Save view, only while it is on screen, so an empty view is never saved over your work.
+
+*Players made 1,306 edits and completed 52 cells.*
 
 ## Saturday, December 5
 
