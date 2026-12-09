@@ -3,10 +3,43 @@ title: "What's new in Pyr: week of December 7"
 summary: "Every update to Pyr from December 7 to 13, 2026, newest first."
 author: "Nurro"
 published: 2026-12-07T21:32:27.599+00:00
-updated: 2026-12-07T21:32:27.599+00:00
+updated: 2026-12-08T21:32:28.101+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Tuesday, December 8
+
+Today brings Mind Control, a new mini game on a real mouse circuit, new Highlight tools To soma and Beyond, and every advent calendar cell through December 31 in the Magical Neuron Forest.
+
+**Mind Control mini game:** Find it under Just for fun in the burger menu: fire the right cells across nine levels, with a leaderboard and a shareable link.
+
+**New Highlight tools:** Highlight can now color back to the soma or beyond your click, and on MEC Two points and Chain follow the cell's 3D shape.
+
+**Advent calendar fully stocked:** Every door through December 31 holds a cell, click any cell to open its card, and a lights button shows cells without decorations.
+
+**Cilia Quest expert review:** Your first 10 quests on each Cilia Quest go to the lab's experts, and Cilia Quest 2 feedback arrives as a note in your bell.
+
+**Smaller fixes:** Notifications remember your last tab, updated lab instructions show again, Training Sim Play opens the Sandbox, and 3D highlights stay bright.
+
+### All 14 updates
+
+- **Notifications remember your tab.** Opening notifications now shows the tab you clicked last, instead of jumping to the newest unread one.
+- **Mind Control, a mini game.** Mind Control is in the burger menu under Just for fun: a mini game played on a real circuit of neurons from a mouse's brain. Fire the right cells at the right moment and make the circuit obey. It opens in a new tab, so your view in Pyr stays as it is. It has nine levels, each with a short tour and the science behind it, and a leaderboard. No sign in is needed, so the link from its Share button works for friends too.
+- **December 8 in the Magical Neuron Forest.** Today's cell has arrived in the advent calendar: The Little Sapling, a bipolar cell from the mouse retina. In the whole forest, click any cell to glide to it and open its card. The whole forest now grows in, each cell from its own cell body, before the lights come on. The calendar's door now always opens the newest cell that has arrived. The picture in the advent notification fills its card, so the snow in front lines up with it.
+- **The Magical Neuron Forest on a phone.** A holiday link opened on a phone now shows the day's cell on its own, with nothing standing in front of it. On a phone, the row of days sits above the tabs along the bottom. The little bipolar cell of December 8 wears smaller ornaments, up in its branches.
+- **Highlights stay bright in 3D.** Highlights in 3D keep their full color however many marks you add, even far apart ones. In the Magical Forest the music note stays upright when the row of days is folded away. Show Today in Pyr now sits on the far right of the Notifications header.
+- **The advent calendar opens on the right day.** A link to a day of the Magical Neuron Forest now always opens on that day's cell. Before, it could bring back the cell you looked at last. In the whole forest, a click on a cell now only centers the view on it and shows its card. The rest of the forest stays as it is. The cells for December 9, 10 and 11 are ready behind their doors.
+- **Two points and Chain on MEC.** On MEC, Highlight's Two points and Chain now color along the cell, following its 3D mesh. Show the cell in 3D first. Your computer works out the path from the cell's 3D shape, so it doesn't wait on the server. Your marks save and share like any highlight. Thanks to toknow for the idea.
+- **Tidier lights in the Magical Neuron Forest.** The little bipolar cell of December 8 now wears small lights set right on the cell. When you zoom in on the forest, cells close in front of you stay whole for longer. The stellate cell in the MEC cell types view and the MEC tour is its newest, freshly proofread version.
+- **See the forest cells plain.** The Magical Neuron Forest has a lights button beside the music note: turn the lights off to see the cells without their decorations.
+- **Every door of the advent calendar has its cell.** The cells for every day through December 31 are ready behind their doors in the Magical Neuron Forest: more mouse and fruit fly cells, and on the last day a human one. Zooming in on the forest no longer cuts cells off. Cells in front of you and behind stay whole. The giant cells wear larger ornaments.
+- **To soma and Beyond in one click.** One click in Highlight now has a switch: Around colors the branch around your click, To soma colors the way back to the soma, and Beyond colors everything past your click, away from the soma. On MEC, To soma and Beyond follow the cell's 3D mesh, worked out on your computer. If the cell's soma isn't marked yet, Pyr asks you to click it once, at the top of the screen. On MEC, stretches in your Checked color now show and count. Before, they could vanish. On MEC, Chain in Checked stays on Chain after the first click. The MEC Highlight box is smaller and opens with a color picked.
+- **The lab's updated instructions are back.** Instructions and tutorial words that the lab updated in Pyr show again, such as the Cilia Quest 2 Instructions. For a while Pyr was showing the older wording instead.
+- **Your first 10 Cilia Quests get an expert review.** Your first 10 quests on each Cilia Quest are sent to the lab's experts for review. The Quests tab now says so and counts how many you have sent. On Cilia Quest 2, a reviewer's feedback and tips now arrive as a note in your bell, and the cell waits under Needs your update until you send your update back. You can do as many quests as you like. Only your first 10 are reviewed.
+- **The Training Sim always opens on the Sandbox.** Pressing Play right after a tutorial now takes you to the Sandbox itself, so no extra cells from the tutorial show up beside your Training Sim cell. A hint's gold piece and pin no longer stay behind after you refresh the page.
+
+*Players made 1,606 edits and completed 68 cells.*
 
 ## Monday, December 7
 
