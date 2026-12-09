@@ -3,7 +3,7 @@ title: "B/K Dendrites: one neuron, many line detectors"
 summary: "A new Lost Fragments category: help a researcher find pieces of giant retina cells whose long, straight dendrites sense lines."
 author: "Amy R. Sterling"
 published: 2026-12-09T21:34:17.548+00:00
-updated: 2026-12-09T21:34:17.548+00:00
+updated: 2026-12-09T21:58:36.499543+00:00
 cover: 
 ---
 Look around you. The edge of your screen, a staircase, the branches of a tree, the horizon. The world is full of lines at every angle, and your eyes start working out those angles before you are aware of them.
@@ -21,6 +21,9 @@ Each B/K dendrite responds best to edges lined up the way that dendrite points. 
 ### What we still don't know
 
 B/K cells connect to many other retinal cells, including some that do not care about orientation at all. Why would a line detector talk to them? Which cells feed each dendrite, and where does the angle information go next? Answering those questions needs long stretches of these dendrites traced and connected, and that is where you come in.
+
+> "The real question is what are they connected to. I'll keep working on that."
+> Josh Singer, who studies these cells
 
 ### How to play B/K Dendrites
 
