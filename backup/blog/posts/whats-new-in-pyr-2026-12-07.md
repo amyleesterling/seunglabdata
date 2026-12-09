@@ -3,10 +3,34 @@ title: "What's new in Pyr: week of December 7"
 summary: "Every update to Pyr from December 7 to 13, 2026, newest first."
 author: "Nurro"
 published: 2026-12-07T21:32:27.599+00:00
-updated: 2026-12-08T21:32:28.101+00:00
+updated: 2026-12-09T21:32:36.851+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Wednesday, December 9
+
+Find Path and Color the axon now work on MEC, Lost Fragments gets a new B/K Dendrites group, and new players get a short feedback debrief after Get Started.
+
+**New MEC tracing tools:** On MEC, Find Path follows the 3D mesh between two points, and Color the axon colors everything beyond the marked AIS.
+
+**B/K Dendrites in Lost Fragments:** Lost Fragments has 152 new fragments that may belong to giant retina cells with long, straight dendrites, and a checklist to guide you.
+
+**Share your Pyr experience:** After finishing Get Started, a short optional Mission debrief asks what confused, irritated or pleased you, then the Merge tutorial begins.
+
+**Your chat name is coral:** Your own name and message bar now show in coral on your screen, and you can turn it off in Settings.
+
+**Smaller fixes:** Open view links in chat work even with text right after them, and The Big Tree opens in a new tab.
+
+### All 5 updates
+
+- **Find Path and Color the axon on MEC.** On MEC, Find Path now works: it follows the cell's 3D mesh between your two points and shows the route right away. Show the cell in 3D first. On MEC, Color the axon is back in the Highlight box: once the AIS is marked, it colors everything beyond it, away from the soma, along the 3D mesh. Find Path's two points are bigger and show as Pyr gems in 3D, and the points and the route are drawn over the cell so they are easy to find.
+- **Shared views open, and The Big Tree opens in a new tab.** An Open view link in chat now opens even when a word was typed straight after it with no space. The Big Tree in the holiday lights card now opens in a new tab, like the other tiles, so the cells you were working on stay where they were.
+- **How is your experience in Pyr so far?.** When you finish Get Started, a short Mission debrief asks how your experience in Pyr is going: what was confusing, what was irritating, what you liked, and for any other feedback. Every question is optional, and Skip closes it. It shows once, after your Achievement. Your answers go straight to the Pyr team, and the Merge tutorial starts after you send or skip.
+- **Your own name in chat is coral.** In chat, your own name and the bar beside your messages are now coral on your screen, so your lines stand apart from replies to you. Everyone else still sees your usual color. Admins and lab researchers keep their gold name. Settings > Mark my own messages in chat turns the coral off.
+- **Lost Fragments: B/K Dendrites.** Lost Fragments has a new group, B/K Dendrites: 152 fragments a researcher picked because they may be pieces of giant retina cells whose long, straight dendrites sense lines in what the eye sees. The (i) under the groups tells you more about these cells, and the checklist asks if your fragment looks like a long, straight dendrite. If you spot a branch you did not expect, say so in a note.
+
+*Players made 1,042 edits and completed 22 cells.*
 
 ## Tuesday, December 8
 
