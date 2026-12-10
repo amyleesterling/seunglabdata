@@ -4,11 +4,14 @@ summary: "A new Lost Fragments category: help a researcher find pieces of giant 
 author: "Amy R. Sterling"
 published: 2026-12-09T21:34:17.548+00:00
 updated: 2026-12-09T21:58:36.499543+00:00
-cover: 
+cover: https://connectome.quest/assets/images/blog/bk-dendrites/cover.jpg
 ---
 Look around you. The edge of your screen, a staircase, the branches of a tree, the horizon. The world is full of lines at every angle, and your eyes start working out those angles before you are aware of them.
 
 Some of the cells that help are enormous. In the mouse retina, a group of widefield amacrine cells called **B/K cells** sends out dendrites that run mostly straight for more than half a millimeter. That is a very long way for a neuron.
+
+![All 943 known widefield amacrine cells in EyeWire II, seen from above, with the 444 B/K cells in cyan](https://connectome.quest/assets/images/blog/bk-dendrites/all-wacs.jpg)
+^ Every known widefield amacrine cell in EyeWire II, 943 in all, seen from above. The 444 B/K cells are in cyan.
 
 ### Why B/K?
 
