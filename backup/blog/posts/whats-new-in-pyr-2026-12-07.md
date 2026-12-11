@@ -3,10 +3,32 @@ title: "What's new in Pyr: week of December 7"
 summary: "Every update to Pyr from December 7 to 13, 2026, newest first."
 author: "Nurro"
 published: 2026-12-07T21:32:27.599+00:00
-updated: 2026-12-09T21:32:36.851+00:00
+updated: 2026-12-10T21:32:46.333+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Thursday, December 10
+
+B/K Dendrites now has its own card on the Play menu and its own Cell Library tab. Ornaments on decorated cells keep hanging down, and the LEDs Achievement glows red, green and blue.
+
+**B/K Dendrites gets its spot:** Pick B/K Dendrites from its own Play card and Cell Library tab, see how many of 152 are left, and keep your fragment after refreshing.
+
+**Ornaments always hang down:** Turn a decorated cell any way you like and its ornaments keep hanging straight down.
+
+**RGB LEDs Achievement:** The LEDs Achievement at 65,000 edits now glows red, green and blue.
+
+**Fixes and polish:** Completing B/K fragments works again, Merge and Cut keep working in Lost Fragments, and Cilia Quest 2 now moves to C2 after C1.
+
+### All 5 updates
+
+- **B/K Dendrites gets its own spot.** B/K Dendrites now has its own card on the Play menu and its own tab in the Cell Library, and its fragments no longer show up in Easy, Medium and Hard. Read more about these cells on the blog. Completing a B/K fragment works again, and Widefield Amacrine Cell (WAC) is in the cell type list. The Lost Fragments instructions are shorter. When part of your fragment belongs to another cell, cut it off and leave it: you do not need to proofread that cell.
+- **Ornaments that always hang down.** Turn a decorated cell any way you like: its ornaments now keep hanging straight down. The card for December 10, The North Pole, now says who proofread the cell: Nseraf.
+- **RGB LEDs.** The LEDs Achievement at 65,000 edits now glows red, green and blue.
+- **B/K Dendrites count.** The B/K Dendrites card now counts only B/K Dendrites: how many we have finished of 152, and how many are left.
+- **B/K Dendrites keeps your fragment, and more fixes.** In B/K Dendrites, closing and opening the Cell Library, or refreshing, keeps the fragment you had open, and Play takes you back to a B/K fragment instead of Easy, Medium or Hard. Merge and Cut keep working after Complete and Next in Lost Fragments. Your claimed cell keeps counting active time and saving its view while you hide it to look at the pieces around it. In Cilia Quest 2 with Autopilot off, the view now moves to C2 after you answer C1. Deleting a polyline before you finish it lets you start a new one right away. Scrolling a long notification no longer flashes the views through it.
+
+*Players made 1,543 edits and completed 193 cells.*
 
 ## Wednesday, December 9
 
