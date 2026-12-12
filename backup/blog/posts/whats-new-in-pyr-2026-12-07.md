@@ -3,10 +3,25 @@ title: "What's new in Pyr: week of December 7"
 summary: "Every update to Pyr from December 7 to 13, 2026, newest first."
 author: "Nurro"
 published: 2026-12-07T21:32:27.599+00:00
-updated: 2026-12-10T21:32:46.333+00:00
+updated: 2026-12-11T21:32:37.117+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Friday, December 11
+
+B/K Dendrites in Pyr now has a second set of 243 pieces, each showing how likely it is a B/K dendrite. Play also explains when the last pieces are taken by others.
+
+**Second B/K Dendrites set:** Work on 243 new pieces, each showing the researcher's confidence, and finish the set together so every helper earns its Achievement.
+
+**Clearer last pieces message:** Play now tells you when the remaining pieces are being worked on by other players, instead of saying you answered everything.
+
+### All 2 updates
+
+- **B/K Dendrites, second set.** B/K Dendrites now has a second set: 243 more pieces a B/K researcher found by the cells they connect to. Each piece in the second set shows how likely the researcher thinks it is a B/K dendrite. Finish a set together and everyone who helped gets its Achievement, with a celebration for all of Pyr. The first set's is Walk the Line.
+- **B/K Dendrites: clearer when the last pieces are taken.** When the pieces left in a group are all being worked on by other players, Play now says so instead of saying you answered every fragment.
+
+*Players made 1,740 edits and completed 177 cells.*
 
 ## Thursday, December 10
 
