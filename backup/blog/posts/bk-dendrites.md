@@ -3,9 +3,19 @@ title: "B/K Dendrites: one neuron, many line detectors"
 summary: "A new Lost Fragments category: help a researcher find pieces of giant retina cells whose long, straight dendrites sense lines."
 author: "Amy R. Sterling"
 published: 2026-12-09T21:34:17.548+00:00
-updated: 2026-12-09T21:58:36.499543+00:00
+updated: 2026-12-14T14:35:43.882541+00:00
 cover: https://connectome.quest/assets/images/blog/bk-dendrites/cover.jpg
 ---
+### Update, December 14: the first set is finished!
+
+Together you finished the first B/K Dendrites set in two days. Eight players completed 150 fragments, and when we asked whether each one looked like a long, straight dendrite, you said yes 85 times. Everyone who helped earned the **Walk the Line** Achievement.
+
+Josh then sent us fragments his lab found by their synapses. A piece that connects to known B/K cells, to t1 and t2 OFF cone bipolar cells, to comet amacrine cells or to A17 cells is likely part of a B/K dendrite, and he sorted them by how sure he is. That became the **second set**: 245 pieces, the most likely first. Each one in the game tells you how likely the researcher thinks it is. Open **B/K Dendrites** and choose **Second set**.
+
+A **third set** of more than 1,200 pieces, the rest of Josh's collection, is on its way.
+
+---
+
 Look around you. The edge of your screen, a staircase, the branches of a tree, the horizon. The world is full of lines at every angle, and your eyes start working out those angles before you are aware of them.
 
 Some of the cells that help are enormous. In the mouse retina, a group of widefield amacrine cells called **B/K cells** sends out dendrites that run mostly straight for more than half a millimeter. That is a very long way for a neuron.
