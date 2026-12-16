@@ -3,10 +3,28 @@ title: "What's new in Pyr: week of December 14"
 summary: "Every update to Pyr from December 14 to 20, 2026, newest first."
 author: "Nurro"
 published: 2026-12-14T21:32:20.325+00:00
-updated: 2026-12-14T21:32:20.325+00:00
+updated: 2026-12-15T21:33:29.736+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Tuesday, December 15
+
+Pyr has a new Play window that shows every way to play by dataset, with progress for each mode and a two part Play button to start or choose.
+
+**New Play window:** See every way to play, grouped by dataset, with open counts, progress, your own totals, and full instructions under How it works.
+
+**Two part Play button:** Press Play to start, or the arrows beside it to choose what to play, and every Cell Library tab has one Play button in the same place.
+
+**Look without playing:** Use View dataset to look at a dataset without playing, landing on your cell if you hold one there, and open View Only datasets with Show.
+
+**Cilia Quest 2 first:** Pyr now starts you on Cilia Quest 2 when you play Cilia Quest.
+
+### The update
+
+- **A new Play window.** The Play window shows every way to play, grouped by dataset: the one you are on at the top, the others below it. Each mode shows how many are open, how much of it is done, and how many you have done. How it works opens that mode's full instructions, the same ones its Cell Library tab shows. The Play button has two parts: press Play to start, or the arrows beside it to choose what to play. Each dataset has a View dataset button to go and look without playing. If you hold a cell there, you land on it. The Cell Library has one Play button in the same place on every tab. Cilia Quest 2 is now the Cilia Quest Pyr starts you on. The dataset picker shows View Only datasets folded away at the side, with Show to open them.
+
+*Players made 1,671 edits and completed 85 cells.*
 
 ## Monday, December 14
 
