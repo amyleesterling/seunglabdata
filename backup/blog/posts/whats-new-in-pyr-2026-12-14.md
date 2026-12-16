@@ -3,10 +3,28 @@ title: "What's new in Pyr: week of December 14"
 summary: "Every update to Pyr from December 14 to 20, 2026, newest first."
 author: "Nurro"
 published: 2026-12-14T21:32:20.325+00:00
-updated: 2026-12-15T21:33:29.736+00:00
+updated: 2026-12-16T21:32:40.495+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Wednesday, December 16
+
+B/K Dendrites gets a third set of 1,242 pieces, and Cilia Quest 2 replaces Unsure with Unspecified Centriole. Saved views also load reliably again.
+
+**B/K Dendrites third set:** Trace 1,242 new pieces in the Third set; Play moves on when a set runs out, and held pieces return after 48 hours.
+
+**Cilia Quest 2 centrioles:** Mark a centriole as Unspecified Centriole when unsure which one it is, shown in orange, and answer Split or Merged by the lab's definitions.
+
+**Fixes and polish:** Saved views keep the cells layer, closing layers asks first, Week means Monday to Sunday, and Get Started explains split screen better.
+
+### All 3 updates
+
+- **Get Started: clearer split screen steps.** The Get Started step now says to press Space once for the split screen; pressing it again goes back to one view. On the slice, zoom and recenter steps the tutorial box sits over the 3D side, so scrolling and right-clicking on the images reach the images.
+- **Unspecified Centriole, and views load reliably.** In Cilia Quest 2, Unsure is now Unspecified Centriole: a centriole, but not clear which one. Its point shows in orange, and the sheet says Unspecified Centriole. The Cilium split or merged question has two answers, in the lab's words: Split means part or all of the cilium is detached from the cell, Merged means all of it is attached. Opening a saved view no longer sometimes loses the cells layer with an error about segment colors. Closing the images or cells layer from its tab now asks first, also with the Hide button turned on in Settings. The Quests leaderboard's Week now counts this week, Monday to Sunday, not the last 7 days. In chat, the line saying a player has new edit access no longer repeats their name.
+- **B/K Dendrites, third set.** B/K Dendrites has a third set: 1,242 more pieces from the same researcher, biggest first. The B/K tab shows the First, Second and Third set, and opens on the first set with pieces left. When a set runs out, Play goes on to the next. A B/K piece you are holding goes back to everyone 48 hours after you last worked on it, so a set is never stuck waiting. Other Lost Fragments still keep 14 days.
+
+*Players made 686 edits and completed 38 cells.*
 
 ## Tuesday, December 15
 
