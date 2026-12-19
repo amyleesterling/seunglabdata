@@ -3,10 +3,30 @@ title: "What's new in Pyr: week of December 14"
 summary: "Every update to Pyr from December 14 to 20, 2026, newest first."
 author: "Nurro"
 published: 2026-12-14T21:32:20.325+00:00
-updated: 2026-12-18T21:32:33.802+00:00
+updated: 2026-12-19T21:32:11.358+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Saturday, December 19
+
+Next in Lost Fragments and B/K lands on one cell again, the daily save limit is five times higher, and Rogue Nuclei you edit now stay yours.
+
+**Next lands on one cell:** After Complete and Next in Lost Fragments and B/K, you land on a single cell instead of being sent onward.
+
+**More room to save:** The daily save limit is five times higher, and finished cells no longer count toward your five started ones.
+
+**Rogue Nuclei stay yours:** Merging or cutting around a Rogue Nucleus keeps it yours, looking no longer claims it, and Release works right after an edit.
+
+**Skipped cells free immediately:** When you skip or release a cell in Lost Fragments, the next player can start on it without a message that someone is editing.
+
+### All 3 updates
+
+- **Lost Fragments: a skipped cell is free right away.** When a player skips or releases a cell in Lost Fragments, Rogue Nuclei included, the next player no longer sees the message that someone else is editing it.
+- **Rogue Nuclei: a nucleus you work on stays yours.** Merging or cutting the cell around a Rogue Nucleus now keeps that nucleus yours, even if you move on to another one. Just looking at a Rogue Nucleus no longer claims it, and Release works right after an edit.
+- **Lost Fragments and B/K: Next gives you one cell again.** After Complete and Next, some players were sent from cell to cell without stopping, until Pyr refused their saves. Next now lands on one cell. Cells you have finished no longer count toward your five started ones. The daily limit on saves is five times higher.
+
+*Players made 932 edits and completed 115 cells.*
 
 ## Friday, December 18
 
