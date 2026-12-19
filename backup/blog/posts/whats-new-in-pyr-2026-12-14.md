@@ -3,10 +3,33 @@ title: "What's new in Pyr: week of December 14"
 summary: "Every update to Pyr from December 14 to 20, 2026, newest first."
 author: "Nurro"
 published: 2026-12-14T21:32:20.325+00:00
-updated: 2026-12-16T21:32:40.495+00:00
+updated: 2026-12-18T21:32:33.802+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Friday, December 18
+
+Rogue Nuclei is new in Retina: proofread the cells of 97 nuclei the lab found with no cell attached and tell the lab what each one is. Pyr Radio also gets three new songs.
+
+**Rogue Nuclei arrives:** Proofread each nucleus's cell, say what it is, and split off any fused cell. Find it under Quests in the Play menu.
+
+**Three new radio songs:** Pyr Radio now plays Savannah Serenity, Dendrite Drops and Microscopic Frost.
+
+**A free paper to read:** One Magical Neuron Forest cell now links to a free copy of its paper, so everyone can read it.
+
+**Fixes and polish:** B/K Dendrites Next goes straight to one piece, Unspecified Centriole points are kept, and holiday lights and the slim bar look right.
+
+### All 6 updates
+
+- **Rogue Nuclei.** New in Retina: Rogue Nuclei. 97 nuclei the lab found with no cell attached. Proofread each one's cell and tell the lab what it is. Say whether it is a real nucleus, the cell type if you can tell, and whether the cell looks normal. Your answers go straight to the lab's sheet. Another cell fused onto yours? Cut it off, proofread it, and add it under Another cell fused onto it. It counts as its own cell for the lab. Find it in the Play menu under Map neurons, or in the Cell Library. The Play menu's right column is now called Quests.
+- **Holiday lights light up smoothly.** The string of lights on a decorated cell no longer flashes on for a moment before it lights up, bulb by bulb.
+- **Three new songs on Pyr Radio.** Pyr Radio has three new songs: Savannah Serenity, Dendrite Drops and Microscopic Frost. The Magical Neuron Forest's December 17 cell now links to a free copy of its paper, so everyone can read it.
+- **B/K Dendrites: Next goes straight to one piece.** In B/K Dendrites, Complete and Next no longer jumps from piece to piece: some second and third set pieces were offered while another player still held them, then skipped.
+- **Lost Fragments: the slim bar fits its row.** The Lost Fragments slim bar, Rogue Nuclei and B/K Dendrites included, no longer stays tall and empty after its checklist closes. The Rogue Nuclei announcement snows, and its button says Play Rogue Nuclei.
+- **Cilia Quest 2: Unspecified Centriole keeps its point.** Choosing Unspecified Centriole now puts that centriole's point in the orange Unspecified centriole layer, instead of the point disappearing.
+
+*Players made 3,251 edits and completed 445 cells.*
 
 ## Wednesday, December 16
 
