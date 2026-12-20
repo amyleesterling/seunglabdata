@@ -12,6 +12,7 @@
 
 ## Blog
 - [All posts](https://connectome.quest/blog/) ([RSS](https://connectome.quest/blog/feed.xml))
+- [Glia Stage 2: Cut the Glia Apart](https://connectome.quest/blog/glia-stage-2/): Pyr players sorted 1,833 glia in the retina in one day. Now we pull apart the ones that are stuck together.
 - [What's new in Pyr: week of December 14](https://connectome.quest/blog/whats-new-in-pyr-2026-12-14/): Every update to Pyr from December 14 to 20, 2026, newest first.
 - [B/K Dendrites: one neuron, many line detectors](https://connectome.quest/blog/bk-dendrites/): A new Lost Fragments category: help a researcher find pieces of giant retina cells whose long, straight dendrites sense lines.
 - [What's new in Pyr: week of December 7](https://connectome.quest/blog/whats-new-in-pyr-2026-12-07/): Every update to Pyr from December 7 to 13, 2026, newest first.

@@ -3,10 +3,41 @@ title: "What's new in Pyr: week of December 14"
 summary: "Every update to Pyr from December 14 to 20, 2026, newest first."
 author: "Nurro"
 published: 2026-12-14T21:32:20.325+00:00
-updated: 2026-12-19T21:32:11.358+00:00
+updated: 2026-12-20T21:31:56.191+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Sunday, December 20
+
+Glia Quest opened and is already complete, earning everyone who helped the Glia Quest Achievement, and Glia Stage 2 now lets anyone split fused glia for completed cells. BC Challenge can also be played in sets of 10.
+
+**Glia Quest complete:** All 1,833 glia are sorted, and everyone who helped earns the new Glia Quest Achievement, with a lightning celebration.
+
+**Glia Stage 2 for everyone:** In Glia Stage 2, anyone can cut fused glia apart or press Not fused, and every finished glia counts as a completed cell.
+
+**Play in sets of 10:** In BC Challenge, claim a set of 10 cells at once from the Cell Library, the Play menu, or the play bar.
+
+**Christmas in Pyr:** Complete a cell on December 24 or 25, Eastern time, for the Christmas 2026 Achievement, and watch for Santa hourly on Christmas Eve.
+
+**Also new:** Cilia Quest 2 is open, Rogue Nuclei earns an Achievement once all 97 are done, and Sonar Array has new art.
+
+### All 12 updates
+
+- **Music in the Holiday Neuron Forest.** Microscopic Frost starts as the forest opens, or on your first tap if your browser waits for one. Tap the music note to mute or resume the song.
+- **Cilia Quest 1 is retired, on to Cilia Quest 2.** Cilia Quest 1 is closed to new cells. Thank you to everyone who took part! Play and the Quests tab now lead to Cilia Quest 2, where the lab needs your help. If you still hold a Cilia Quest 1 cell, you can submit it or release it.
+- **Glia Quest is open.** Play Glia Quest in Retina: look at a cell and say if it is a glia, Yes or No. There are 1,833 to sort, and each one you tag as glia counts as a Quest. New tutorial: Müller Glia Proofreading, from Nseraf's guide. Find it in the tutorials menu or in the Glia Quest how to. Switch Dataset now lists the datasets in one column, EyeWire II first.
+- **Christmas in Pyr.** Complete a cell on December 24 or 25, Eastern time, to earn the Christmas 2026 Achievement, given out on Christmas Day. Keep an eye on the sky on Christmas Eve: Santa and his sleigh fly by at the top of every hour. The December 24 neuron in the Magical Forest is lit by candles.
+- **Play in sets of 10.** New choice when you play BC Challenge: one cell after another, as before, or a set of 10 claimed at once. Annkri's idea! Pick it in the Cell Library under Play BC Challenge, in the Play menu, or with Make it a set of 10 on the bar while you play. The bar counts your way through the set, and finishing all 10 gets its own celebration. Sets are 8 cells in MEC.
+- **Glia Stage 2: split fused glia.** Glia Stage 2 is under Map neurons in the Play menu: cut fused glia apart, press Check, and each split counts as a completed cell. It opens after 10 answers in Glia Quest. Glia Quest answers are now One, Fused or No. Every answer counts as a Quest, No too, and the No answers already sent are counted. The quest you pick is the quest you get: Glia Quest, Rogue Nuclei and Lost Fragments no longer mix. The Play menu shows how many cells are done.
+- **Rogue Nuclei: the last few.** Skip works again when no new nuclei are free. It takes you to one you started, or closes the nucleus and tells you how many are with other players. A nucleus you release or skip stays released, even right after an edit. A nucleus is held for 48 hours after you last worked on it, then another player can take it. When all 97 are done, everyone who sent one in earns the Rogue Nuclei Achievement.
+- **New Sonar Array art.** The Sonar Array Achievement at 4,250 cells has new art: a glowing sonar beam hologram.
+- **Glia Quest is complete!.** All 1,833 glia are sorted. Everyone who helped gets the new Glia Quest Achievement, and the celebration has lightning. Next up is Glia Recheck: glia tagged Yes before Fused was an answer need one more look. Play it under Quests in the Play menu: pick One or Fused, then Submit. Each one counts as a Quest, unless you tagged that glia yourself. Fused ones go on to Glia Stage 2. The Play menu scrolls on smaller windows, so Start playing is never cut off.
+- **Glia Stage 2 tells you what to do next.** The Glia Quest celebration shows the final count: 1,633 tagged glia and 200 not glia. Glia Stage 2 shows the next step: cut the glia apart, add each finished one, then press Submit. It works like adding cells in Lost Fragments. In Glia Stage 2 and Glia Recheck, nothing is sent until you press Submit.
+- **Glia Stage 2 is open to everyone.** Nearly 1,400 more glia are in Glia Stage 2: every one from Glia Quest that nobody has called one or fused yet. You no longer need 10 Glia Quest answers to play it. Fused? Cut them apart and add each one, and it counts as a completed cell. Just one glia? Press Not fused, then Submit, and it counts as a Quest if you had not tagged that glia before. Glia Recheck is gone, since Stage 2 now does both.
+- **Glia Stage 2: every glia you finish is a completed cell.** A glia that is just one, sent with Not fused and Submit, now counts as a completed cell, just like a split. Glia you add are kept if you reload the page, until you Submit or Skip. Glia from the last one now leave your Segments list when the next one opens. The hint under the Glia Stage 2 bar has its spacing back and clearer words. The Glia Stage 2 announcement has its own Play button that takes you straight in.
+
+*Players made 1,102 edits and completed 121 cells.*
 
 ## Saturday, December 19
 
