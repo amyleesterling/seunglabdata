@@ -3,12 +3,9 @@ title: "Glia Stage 2: Cut the Glia Apart"
 summary: "Pyr players sorted 1,833 glia in the retina in one day. Now we pull apart the ones that are stuck together."
 author: "Amy R. Sterling"
 published: 2026-12-20T21:55:31.265653+00:00
-updated: 2026-12-20T21:55:31.265653+00:00
+updated: 2026-12-20T22:24:58.337779+00:00
 cover: https://javthknksdcrlhiaaptj.supabase.co/storage/v1/object/public/admin-uploads/blog/glia-stage-2/glia-fused.png
 ---
-![Three Müller glia fused into one object, in purple, gold and blue, with a green neuron running through them](https://javthknksdcrlhiaaptj.supabase.co/storage/v1/object/public/admin-uploads/blog/glia-stage-2/glia-fused.png)
-^ Glia stuck together, waiting to be cut apart.
-
 ## What happened in Stage 1
 
 On December 20, Pyr players completed tagging glia in about two hours, incredibly fast! Every one of the lab's 1,833 candidates got an answer: **1,633 were glia and 200 were not glia.** Five players earned the Glia Quest Achievement: Krzysztof Kruk, Amy, Nseraf, Iliyan Georgiev and synapse123.
