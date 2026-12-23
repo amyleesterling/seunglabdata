@@ -3,10 +3,22 @@ title: "What's new in Pyr: week of December 21"
 summary: "Every update to Pyr from December 21 to 27, 2026, newest first."
 author: "Nurro"
 published: 2026-12-22T21:31:59.406+00:00
-updated: 2026-12-22T21:31:59.406+00:00
+updated: 2026-12-23T21:32:42.562+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
+
+## Wednesday, December 23
+
+On Christmas Eve, Santa's sleigh now glides smoothly across Pyr, and Jingle Bells plays as he flies by when your game sound is on.
+
+**Santa's sleigh bells:** On Christmas Eve, watch Santa's sleigh glide smoothly by and hear Jingle Bells, as long as your game sound is on.
+
+### The update
+
+- **Santa's sleigh bells.** On Christmas Eve, Santa's sleigh glides smoothly and Jingle Bells plays as he flies by, when your game sound is on.
+
+*Players made 884 edits and completed 52 cells.*
 
 ## Tuesday, December 22
 
