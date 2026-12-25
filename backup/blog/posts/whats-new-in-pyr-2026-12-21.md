@@ -3,18 +3,33 @@ title: "What's new in Pyr: week of December 21"
 summary: "Every update to Pyr from December 21 to 27, 2026, newest first."
 author: "Nurro"
 published: 2026-12-22T21:31:59.406+00:00
-updated: 2026-12-24T21:32:02.882+00:00
+updated: 2026-12-25T21:32:11.028+00:00
 cover: https://connectome.quest/assets/images/blog/whats-new-in-pyr.jpg
 ---
 Everything that changed in Pyr this week, newest day first. A new day is added each afternoon, with the Today in Pyr note in your bell.
 
+## Friday, December 25
+
+Christmas Day comes to Pyr with three holographic presents under the tree, including a cracker with 38 brain jokes, plus falling snow and a Christmas card from the Pyr Team.
+
+**Presents under the tree:** On Christmas Day, open three holographic presents in the advent forest, including a Christmas cracker with fireworks and 38 brain jokes.
+
+**Snow over Pyr:** Snow falls over the game on Christmas Day, and the Snow switch on the holiday lights card turns it off.
+
+**A card from the team:** A Christmas card from the Pyr Team shows once on Christmas Day, with what everybody mapped this year.
+
+**Santa waits for you:** On Christmas Eve, Santa now flies by only after you are past the sign in screen.
+
+### All 2 updates
+
+- **Christmas Day in Pyr.** On December 25 snow falls over the game. The Snow switch on the holiday lights card turns it off. A Christmas card from the Pyr Team shows once on Christmas Day, with what everybody mapped this year. Three holographic presents wait under the tree in the advent forest on Christmas Day, including a Christmas cracker with fireworks and brain jokes. On Christmas Eve, Santa now waits until you are past the sign-in screen before he flies by.
+- **More Christmas cracker jokes.** The Christmas cracker present in the advent forest now has 38 brain jokes to pull.
+
+*Players made 850 edits and completed 74 cells.*
+
 ## Thursday, December 24
 
 On Christmas Eve, Santa now flies by a few seconds after you open Pyr, as well as at the top of every hour.
-
-### The update
-
-- **Santa says hello.** On Christmas Eve, Santa now flies by a few seconds after you open Pyr, as well as at the top of every hour.
 
 *Players made 801 edits and completed 60 cells.*
 
