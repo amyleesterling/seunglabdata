@@ -12,6 +12,7 @@
 
 ## Blog
 - [All posts](https://connectome.quest/blog/) ([RSS](https://connectome.quest/blog/feed.xml))
+- [What's new in Pyr: week of December 28](https://connectome.quest/blog/whats-new-in-pyr-2026-12-28/): Every update to Pyr from December 28 to January 3, 2027, newest first.
 - [What's new in Pyr: week of December 21](https://connectome.quest/blog/whats-new-in-pyr-2026-12-21/): Every update to Pyr from December 21 to 27, 2026, newest first.
 - [Glia Stage 2: Cut the Glia Apart](https://connectome.quest/blog/glia-stage-2/): Pyr players sorted 1,833 glia in the retina in one day. Now we pull apart the ones that are stuck together.
 - [What's new in Pyr: week of December 14](https://connectome.quest/blog/whats-new-in-pyr-2026-12-14/): Every update to Pyr from December 14 to 20, 2026, newest first.
